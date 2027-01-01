@@ -1,0 +1,34 @@
+# Gradle та збірка
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Тестовий запуск Minecraft (світи, логи, сейви, моди)
+run/
+run-*/
+logs/
+crash-reports/
+
+# Декомпільовані сирці MC/Fabric для пошуку агентом (ніколи не комітити!)
+mc_source/
+fabric-api_source/
+
+# IDE (IntelliJ / VS Code / Eclipse)
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+
+# macOS та системне сміття
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*.log
+*.tmp
