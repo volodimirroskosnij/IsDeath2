@@ -25,6 +25,11 @@ fabric-api_source/
 .classpath
 bin/
 
+# Ненадо народу
+AGENTS.md
+is_death_2_0_game_design_specification.md
+is_death_2_0.md
+
 # macOS та системне сміття
 .DS_Store
 .AppleDouble
